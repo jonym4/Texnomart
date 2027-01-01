@@ -31,3 +31,26 @@ nav > div { flex-wrap: wrap; }
   .carousel-item img { height: 180px; }
   .header { justify-content: center; }
 }
+h3.zor-narx, h3[class] { padding: 0 40px; }
+
+div:has(> .telefonlar) {
+    flex-wrap: wrap;
+    gap: 16px;
+    margin: 0 40px 24px !important;
+}
+
+.telefonlar {
+    display: flex;
+    flex-wrap: wrap;
+    align-content: flex-start;
+    align-items: center;
+    gap: 8px;
+    width: 240px;
+    padding: 12px;
+    border: 1px solid #eee;
+    border-radius: 8px;
+}
+
+.telefonlar img { width: 100%; height: 180px; object-fit: cover; }
+.telefonlar p, .telefonlar h4 { width: 100%; margin: 0; }
+.telefonlar p { min-height: 72px; }
